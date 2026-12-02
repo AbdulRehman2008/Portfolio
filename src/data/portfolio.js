@@ -20,7 +20,7 @@ export const portfolio = {
     github: "https:/github.com/abdulrehman2008",
     linkedin: '',
     // Add a live website or remove the link by leaving the value empty.
-    website: 'arehman.vercel.app',
+    website: 'https://my-portfolio-rehman.vercel.app/',
   },
   focus: [
     { label: 'Frontend', items: ['JavaScript', 'React', 'HTML & CSS', 'Tailwind CSS'] },
